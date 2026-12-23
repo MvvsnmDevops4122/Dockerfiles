@@ -1,0 +1,1 @@
+FROM almalinux:9    # Use AlmaLinux 9 as the base image
