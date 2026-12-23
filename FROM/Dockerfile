@@ -1,1 +1,2 @@
-FROM almalinux:9    # Use AlmaLinux 9 as the base image
+# Use AlmaLinux 9 as the base image
+FROM almalinux:9
