@@ -1,2 +1,3 @@
 FROM almalinux:9
-ENTRYPOINT [ "ping", "yaaho.com" ]
+ENTRYPOINT [ "ping" ]
+CMD ["yaaho.com"]
